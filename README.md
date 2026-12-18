@@ -19,6 +19,8 @@ Tennis, cricket, and vocal-led melodic house when I'm not building.
 
 📍 Los Angeles, CA · [LinkedIn](https://www.linkedin.com/in/ishaanguptasbu)
 
+✍️ **Writing:** I break down AI systems I study — [all articles](https://guptaishaan03.github.io/articles/) · latest: [Decoding Skydive](https://guptaishaan03.github.io/decoding-skydive-openai-desktop-agent/) · [Decoding Michelangelo (Uber)](https://guptaishaan03.github.io/decoding-michelangelo-uber-ml-platform/)
+
 ## Featured work
 
 **[AML Investigation Agent](https://github.com/guptaishaan03/AML_Investigation_Agent)** — an AML case-investigation pipeline built on one rule: the deterministic policy engine decides, the LLM only narrates, humans keep the risk decision. It ships with its own evaluation bench, a per-counterparty findings substrate computed from the ledger (never narrated), and frozen, versioned policy layers with drift detection.
